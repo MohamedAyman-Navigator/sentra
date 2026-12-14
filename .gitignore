@@ -1,0 +1,27 @@
+# Dependencies & Virtual Environments
+node_modules/
+.venv/
+
+# Python Bytecode & Caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Datasets & Secrets
+*.csv
+.env
+.kaggle/
+
+# Build Outputs
+dist/
+*.tsbuildinfo
+
+# OS & Editor Noise
+.DS_Store
+Thumbs.db
+
+# Explicitly keep trained GNN model artifacts
+!backend/models/
+!backend/models/*.pt
+!backend/models/*.pkl
+!backend/models/*.json
